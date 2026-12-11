@@ -11,9 +11,17 @@ public enum ItemType
 }
 
 [CreateAssetMenu(menuName = "Inventory/Item")]
-public class ItemData : ScriptableObject
+public sealed class ItemData : ScriptableObject
 {
     public string displayName;
     public Sprite icon;
     public ItemType type;
+
+    [Header("Consumable")]
+    [Min(0)] public int healAmount;
+
+    [Header("Equipment bonuses")]
+    public int damageBonus;
+    public float attacksPerSecondBonus;
+    public int maxHealthBonus;
 }

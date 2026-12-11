@@ -1,0 +1,2431 @@
+fileFormatVersion: 2
+guid: da124d9721cfd6347965a017005bb51c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 656848047285060488
+    second: pixel-art-slash-effect-teal-sheet_0
+  - first:
+      213: -382490815083081687
+    second: pixel-art-slash-effect-teal-sheet_1
+  - first:
+      213: 8939421846988874111
+    second: pixel-art-slash-effect-teal-sheet_2
+  - first:
+      213: -1910990249732585038
+    second: pixel-art-slash-effect-teal-sheet_3
+  - first:
+      213: -4595099327521620337
+    second: pixel-art-slash-effect-teal-sheet_4
+  - first:
+      213: -7769678338912367150
+    second: pixel-art-slash-effect-teal-sheet_5
+  - first:
+      213: -2050894755152769174
+    second: pixel-art-slash-effect-teal-sheet_6
+  - first:
+      213: -8539678017440198183
+    second: pixel-art-slash-effect-teal-sheet_7
+  - first:
+      213: 6115788082977725120
+    second: pixel-art-slash-effect-teal-sheet_8
+  - first:
+      213: -236860321879243348
+    second: pixel-art-slash-effect-teal-sheet_9
+  - first:
+      213: 3141538768272388113
+    second: pixel-art-slash-effect-teal-sheet_10
+  - first:
+      213: 9200792409149298427
+    second: pixel-art-slash-effect-teal-sheet_11
+  - first:
+      213: 5232901555925403017
+    second: pixel-art-slash-effect-teal-sheet_12
+  - first:
+      213: 4582770183640111233
+    second: pixel-art-slash-effect-teal-sheet_13
+  - first:
+      213: 4947403031346321883
+    second: pixel-art-slash-effect-teal-sheet_14
+  - first:
+      213: -2644718970654074124
+    second: pixel-art-slash-effect-teal-sheet_15
+  - first:
+      213: 7215768779923673831
+    second: pixel-art-slash-effect-teal-sheet_16
+  - first:
+      213: 1425194199041395726
+    second: pixel-art-slash-effect-teal-sheet_17
+  - first:
+      213: -93240652292360420
+    second: pixel-art-slash-effect-teal-sheet_18
+  - first:
+      213: 6796635557626739019
+    second: pixel-art-slash-effect-teal-sheet_19
+  - first:
+      213: -1564574102320914500
+    second: pixel-art-slash-effect-teal-sheet_20
+  - first:
+      213: 121729937901701667
+    second: pixel-art-slash-effect-teal-sheet_21
+  - first:
+      213: 977956876605699523
+    second: pixel-art-slash-effect-teal-sheet_22
+  - first:
+      213: -2054035258636257724
+    second: pixel-art-slash-effect-teal-sheet_23
+  - first:
+      213: -1199703580277493189
+    second: pixel-art-slash-effect-teal-sheet_24
+  - first:
+      213: -1694061934157984880
+    second: pixel-art-slash-effect-teal-sheet_25
+  - first:
+      213: 4255680056523818475
+    second: pixel-art-slash-effect-teal-sheet_26
+  - first:
+      213: -9091945064370506846
+    second: pixel-art-slash-effect-teal-sheet_27
+  - first:
+      213: 1522268556580181175
+    second: pixel-art-slash-effect-teal-sheet_28
+  - first:
+      213: 7140226426842626332
+    second: pixel-art-slash-effect-teal-sheet_29
+  - first:
+      213: -4451288340694407252
+    second: pixel-art-slash-effect-teal-sheet_30
+  - first:
+      213: 6934450915947411895
+    second: pixel-art-slash-effect-teal-sheet_31
+  - first:
+      213: 4230134235759018357
+    second: pixel-art-slash-effect-teal-sheet_32
+  - first:
+      213: 2422449650580360906
+    second: pixel-art-slash-effect-teal-sheet_33
+  - first:
+      213: 3759905626335815156
+    second: pixel-art-slash-effect-teal-sheet_34
+  - first:
+      213: -8714882491142259652
+    second: pixel-art-slash-effect-teal-sheet_35
+  - first:
+      213: -2082485962028160929
+    second: pixel-art-slash-effect-teal-sheet_36
+  - first:
+      213: -4698520554513611412
+    second: pixel-art-slash-effect-teal-sheet_37
+  - first:
+      213: -7935951244392473304
+    second: pixel-art-slash-effect-teal-sheet_38
+  - first:
+      213: 7499831923357946433
+    second: pixel-art-slash-effect-teal-sheet_39
+  - first:
+      213: -51983320827551090
+    second: pixel-art-slash-effect-teal-sheet_40
+  - first:
+      213: -411425662642022898
+    second: pixel-art-slash-effect-teal-sheet_41
+  - first:
+      213: -407863650135802068
+    second: pixel-art-slash-effect-teal-sheet_42
+  - first:
+      213: 4037785546435573013
+    second: pixel-art-slash-effect-teal-sheet_43
+  - first:
+      213: 1669282170686612849
+    second: pixel-art-slash-effect-teal-sheet_44
+  - first:
+      213: -9087450635278433796
+    second: pixel-art-slash-effect-teal-sheet_45
+  - first:
+      213: -671411927660583526
+    second: pixel-art-slash-effect-teal-sheet_46
+  - first:
+      213: 4520068874904162625
+    second: pixel-art-slash-effect-teal-sheet_47
+  - first:
+      213: 2710315670949352843
+    second: pixel-art-slash-effect-teal-sheet_48
+  - first:
+      213: 3112460583489551126
+    second: pixel-art-slash-effect-teal-sheet_49
+  - first:
+      213: 2173494428939104381
+    second: pixel-art-slash-effect-teal-sheet_50
+  - first:
+      213: -3182914322458022070
+    second: pixel-art-slash-effect-teal-sheet_51
+  - first:
+      213: -835909645074189529
+    second: pixel-art-slash-effect-teal-sheet_52
+  - first:
+      213: 7075983603784261611
+    second: pixel-art-slash-effect-teal-sheet_53
+  - first:
+      213: 5807834058490809508
+    second: pixel-art-slash-effect-teal-sheet_54
+  - first:
+      213: -3209930918407017621
+    second: pixel-art-slash-effect-teal-sheet_55
+  - first:
+      213: 6708323591444160261
+    second: pixel-art-slash-effect-teal-sheet_56
+  - first:
+      213: -1296489086636275003
+    second: pixel-art-slash-effect-teal-sheet_57
+  - first:
+      213: 4977852879300991299
+    second: pixel-art-slash-effect-teal-sheet_58
+  - first:
+      213: 7877318848246182032
+    second: pixel-art-slash-effect-teal-sheet_59
+  - first:
+      213: 4483015223797038355
+    second: pixel-art-slash-effect-teal-sheet_60
+  - first:
+      213: -6821758221910557762
+    second: pixel-art-slash-effect-teal-sheet_61
+  - first:
+      213: 1466599671621090771
+    second: pixel-art-slash-effect-teal-sheet_62
+  - first:
+      213: 1711902588896350739
+    second: pixel-art-slash-effect-teal-sheet_63
+  - first:
+      213: 4702144797130634840
+    second: pixel-art-slash-effect-teal-sheet_64
+  - first:
+      213: 1207132878934126574
+    second: pixel-art-slash-effect-teal-sheet_65
+  - first:
+      213: -2595706361560962626
+    second: pixel-art-slash-effect-teal-sheet_66
+  - first:
+      213: -3784187105137967899
+    second: pixel-art-slash-effect-teal-sheet_67
+  - first:
+      213: 3070778227050121046
+    second: pixel-art-slash-effect-teal-sheet_68
+  - first:
+      213: -4152781292401754997
+    second: pixel-art-slash-effect-teal-sheet_69
+  - first:
+      213: 7431366724706632713
+    second: pixel-art-slash-effect-teal-sheet_70
+  - first:
+      213: 5611134476263733679
+    second: pixel-art-slash-effect-teal-sheet_71
+  - first:
+      213: 6913341960892578894
+    second: pixel-art-slash-effect-teal-sheet_72
+  - first:
+      213: 8749366308356679913
+    second: pixel-art-slash-effect-teal-sheet_73
+  - first:
+      213: -2836675446453026183
+    second: pixel-art-slash-effect-teal-sheet_74
+  - first:
+      213: 8162405355329755652
+    second: pixel-art-slash-effect-teal-sheet_75
+  - first:
+      213: 1853443226954673330
+    second: pixel-art-slash-effect-teal-sheet_76
+  - first:
+      213: -6195051485273569204
+    second: pixel-art-slash-effect-teal-sheet_77
+  - first:
+      213: 2299805282453784282
+    second: pixel-art-slash-effect-teal-sheet_78
+  - first:
+      213: -2561104459340429125
+    second: pixel-art-slash-effect-teal-sheet_79
+  - first:
+      213: 4074757145146315797
+    second: pixel-art-slash-effect-teal-sheet_80
+  - first:
+      213: -1691179137583485106
+    second: pixel-art-slash-effect-teal-sheet_81
+  - first:
+      213: 1596361751301916946
+    second: pixel-art-slash-effect-teal-sheet_82
+  - first:
+      213: -2954643115532487063
+    second: pixel-art-slash-effect-teal-sheet_83
+  - first:
+      213: -8194340984507759468
+    second: pixel-art-slash-effect-teal-sheet_84
+  - first:
+      213: -467647079591239672
+    second: pixel-art-slash-effect-teal-sheet_85
+  - first:
+      213: 8680935599685915148
+    second: pixel-art-slash-effect-teal-sheet_86
+  - first:
+      213: 8004851826354289515
+    second: pixel-art-slash-effect-teal-sheet_87
+  - first:
+      213: -126009425935503935
+    second: pixel-art-slash-effect-teal-sheet_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1208
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883c5d1a1d79d1900800000000000000
+      internalID: 656848047285060488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1214
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9209f1551ae11baf0800000000000000
+      internalID: -382490815083081687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1220
+        width: 179
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7163278ec43f0c70800000000000000
+      internalID: 8939421846988874111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1055
+        width: 232
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b944732e7cca75e0800000000000000
+      internalID: -1910990249732585038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 791
+        width: 209
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eff6be18dea30c0800000000000000
+      internalID: -4595099327521620337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 791
+        width: 212
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddc41e57be8c2490800000000000000
+      internalID: -7769678338912367150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1013
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f48671612c983e0800000000000000
+      internalID: -2050894755152769174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 791
+        width: 203
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1d34a9618fc7980800000000000000
+      internalID: -8539678017440198183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1013
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca547fcbd4afd450800000000000000
+      internalID: 6115788082977725120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 791
+        width: 200
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5c00dcac086bcf0800000000000000
+      internalID: -236860321879243348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 1019
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1107efa7ddcf89b20800000000000000
+      internalID: 3141538768272388113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 1013
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6547fb2f7cfaf70800000000000000
+      internalID: 9200792409149298427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 791
+        width: 200
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985c5817d300f9840800000000000000
+      internalID: 5232901555925403017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1013
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188de139335499f30800000000000000
+      internalID: 4582770183640111233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 1013
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9961438d4b8a440800000000000000
+      internalID: 4947403031346321883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1016
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa5d67cb121c4bd0800000000000000
+      internalID: -2644718970654074124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 998
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e254bc797f832460800000000000000
+      internalID: 7215768779923673831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 800
+        width: 199
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c4fc1b29e47c310800000000000000
+      internalID: 1425194199041395726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 983
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17fc79ee1eb4bef0800000000000000
+      internalID: -93240652292360420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 749
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4971209700825e50800000000000000
+      internalID: 6796635557626739019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 755
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfd266b424894ae0800000000000000
+      internalID: -1564574102320914500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 734
+        width: 65
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a492bcbb870b100800000000000000
+      internalID: 121729937901701667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 749
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5bbbb0996629d00800000000000000
+      internalID: 977956876605699523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 755
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446bbd4a0d99e73e0800000000000000
+      internalID: -2054035258636257724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 716
+        width: 74
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32bbc533fbc95fe0800000000000000
+      internalID: -1199703580277493189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 752
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b800b75ab7d78e0800000000000000
+      internalID: -1694061934157984880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 752
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be501deb6763f0b30800000000000000
+      internalID: 4255680056523818475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 716
+        width: 62
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a374d8922ce2d180800000000000000
+      internalID: -9091945064370506846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 752
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b455b7df2f202510800000000000000
+      internalID: 1522268556580181175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 755
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19bfcbca1e271360800000000000000
+      internalID: 7140226426842626332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 716
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7621c86d8d932c0800000000000000
+      internalID: -4451288340694407252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 749
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b97d652e5e1c3060800000000000000
+      internalID: 6934450915947411895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 758
+        width: 29
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57182aadca474ba30800000000000000
+      internalID: 4230134235759018357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 734
+        width: 56
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace8c1d5f154e9120800000000000000
+      internalID: 2422449650580360906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 749
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f52dbe0f3edd2430800000000000000
+      internalID: 3759905626335815156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 734
+        width: 86
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cb1383c848e0780800000000000000
+      internalID: -8714882491142259652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 716
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58e29f0d068913e0800000000000000
+      internalID: -2082485962028160929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 719
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65485213708bceb0800000000000000
+      internalID: -4698520554513611412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 719
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dda23c366ddd190800000000000000
+      internalID: -7935951244392473304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 692
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14292e20661c41860800000000000000
+      internalID: 7499831923357946433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 689
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8224d3f171574ff0800000000000000
+      internalID: -51983320827551090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 689
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e061eb62a825a4af0800000000000000
+      internalID: -411425662642022898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 692
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f7cd0db2af65af0800000000000000
+      internalID: -407863650135802068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 542
+        width: 200
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515bf76bf88190830800000000000000
+      internalID: 4037785546435573013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 599
+        width: 59
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1752bad3a4b7a2710800000000000000
+      internalID: 1669282170686612849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_45
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 638
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1c45a6bc3e2e180800000000000000
+      internalID: -9087450635278433796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_46
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 653
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95a4d9b86aaea6f0800000000000000
+      internalID: -671411927660583526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 653
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14156f081b28abe30800000000000000
+      internalID: 4520068874904162625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 650
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b855c1c2eb9fc9520800000000000000
+      internalID: 2710315670949352843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_49
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 488
+        width: 206
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bbc40096ea13b20800000000000000
+      internalID: 3112460583489551126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_50
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 602
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70b43edaadc92e10800000000000000
+      internalID: 2173494428939104381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_51
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 602
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fe26b994404d3d0800000000000000
+      internalID: -3182914322458022070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_52
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 617
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723b70d4b904664f0800000000000000
+      internalID: -835909645074189529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_53
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 605
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef9c04f891f23260800000000000000
+      internalID: 7075983603784261611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 602
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac82c21e42999050800000000000000
+      internalID: 5807834058490809508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_55
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 491
+        width: 176
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b6ece26d80473d0800000000000000
+      internalID: -3209930918407017621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_56
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 599
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fd662a3c0c81d50800000000000000
+      internalID: 6708323591444160261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_57
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 491
+        width: 194
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cacfd77b02f10ee0800000000000000
+      internalID: -1296489086636275003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_58
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 491
+        width: 188
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34914e6e1d2e41540800000000000000
+      internalID: 4977852879300991299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 548
+        width: 152
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090f334b1cbd15d60800000000000000
+      internalID: 7877318848246182032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_60
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 488
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d3711189ed63e30800000000000000
+      internalID: 4483015223797038355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_61
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 485
+        width: 62
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbbb675a0f3451a0800000000000000
+      internalID: -6821758221910557762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_62
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 470
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddfda681a86a5410800000000000000
+      internalID: 1466599671621090771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_63
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 470
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3121d35a556e1c710800000000000000
+      internalID: 1711902588896350739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_64
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 470
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8563c6ba7cf514140800000000000000
+      internalID: 4702144797130634840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_65
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 473
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef209d25f890c010800000000000000
+      internalID: 1207132878934126574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_66
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 455
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9efe911d23afbd0800000000000000
+      internalID: -2595706361560962626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_67
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 455
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec33aa90eddb7bc0800000000000000
+      internalID: -3784187105137967899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_68
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 452
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657835f17889d9a20800000000000000
+      internalID: 3070778227050121046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_69
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 455
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c718cba6b5e56c0800000000000000
+      internalID: -4152781292401754997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 476
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9040ccdb9a4812760800000000000000
+      internalID: 7431366724706632713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 473
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9b5acb311cedd40800000000000000
+      internalID: 5611134476263733679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 305
+        width: 77
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cfdcd82ef11ff50800000000000000
+      internalID: 6913341960892578894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 458
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8ee532d4efb6970800000000000000
+      internalID: 8749366308356679913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_74
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 389
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9724817f5ba12a8d0800000000000000
+      internalID: -2836675446453026183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_75
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 392
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a1d25ac60b64170800000000000000
+      internalID: 8162405355329755652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_76
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 392
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcacf18bc0c8b910800000000000000
+      internalID: 1853443226954673330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_77
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 356
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4843073f71c60aa0800000000000000
+      internalID: -6195051485273569204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 392
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6893138bc8aef10800000000000000
+      internalID: 2299805282453784282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_79
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 44
+        width: 80
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb848544011257cd0800000000000000
+      internalID: -2561104459340429125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_80
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 305
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5145e66d8027c8830800000000000000
+      internalID: 4074757145146315797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_81
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 353
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fe8ccd889b788e0800000000000000
+      internalID: -1691179137583485106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_82
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 302
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2190f5f0e8a672610800000000000000
+      internalID: 1596361751301916946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_83
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 308
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966f1a4adbffef6d0800000000000000
+      internalID: -2954643115532487063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_84
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 140
+        width: 77
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4948df14a4ad74e80800000000000000
+      internalID: -8194340984507759468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_85
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 299
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80027b475759289f0800000000000000
+      internalID: -467647079591239672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_86
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 302
+        width: 65
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0252513fe0e87870800000000000000
+      internalID: 8680935599685915148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_87
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 299
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bfb751352f61f60800000000000000
+      internalID: 8004851826354289515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-art-slash-effect-teal-sheet_88
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 302
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd63c04813504ef0800000000000000
+      internalID: -126009425935503935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixel-art-slash-effect-teal-sheet_0: 656848047285060488
+      pixel-art-slash-effect-teal-sheet_1: -382490815083081687
+      pixel-art-slash-effect-teal-sheet_10: 3141538768272388113
+      pixel-art-slash-effect-teal-sheet_11: 9200792409149298427
+      pixel-art-slash-effect-teal-sheet_12: 5232901555925403017
+      pixel-art-slash-effect-teal-sheet_13: 4582770183640111233
+      pixel-art-slash-effect-teal-sheet_14: 4947403031346321883
+      pixel-art-slash-effect-teal-sheet_15: -2644718970654074124
+      pixel-art-slash-effect-teal-sheet_16: 7215768779923673831
+      pixel-art-slash-effect-teal-sheet_17: 1425194199041395726
+      pixel-art-slash-effect-teal-sheet_18: -93240652292360420
+      pixel-art-slash-effect-teal-sheet_19: 6796635557626739019
+      pixel-art-slash-effect-teal-sheet_2: 8939421846988874111
+      pixel-art-slash-effect-teal-sheet_20: -1564574102320914500
+      pixel-art-slash-effect-teal-sheet_21: 121729937901701667
+      pixel-art-slash-effect-teal-sheet_22: 977956876605699523
+      pixel-art-slash-effect-teal-sheet_23: -2054035258636257724
+      pixel-art-slash-effect-teal-sheet_24: -1199703580277493189
+      pixel-art-slash-effect-teal-sheet_25: -1694061934157984880
+      pixel-art-slash-effect-teal-sheet_26: 4255680056523818475
+      pixel-art-slash-effect-teal-sheet_27: -9091945064370506846
+      pixel-art-slash-effect-teal-sheet_28: 1522268556580181175
+      pixel-art-slash-effect-teal-sheet_29: 7140226426842626332
+      pixel-art-slash-effect-teal-sheet_3: -1910990249732585038
+      pixel-art-slash-effect-teal-sheet_30: -4451288340694407252
+      pixel-art-slash-effect-teal-sheet_31: 6934450915947411895
+      pixel-art-slash-effect-teal-sheet_32: 4230134235759018357
+      pixel-art-slash-effect-teal-sheet_33: 2422449650580360906
+      pixel-art-slash-effect-teal-sheet_34: 3759905626335815156
+      pixel-art-slash-effect-teal-sheet_35: -8714882491142259652
+      pixel-art-slash-effect-teal-sheet_36: -2082485962028160929
+      pixel-art-slash-effect-teal-sheet_37: -4698520554513611412
+      pixel-art-slash-effect-teal-sheet_38: -7935951244392473304
+      pixel-art-slash-effect-teal-sheet_39: 7499831923357946433
+      pixel-art-slash-effect-teal-sheet_4: -4595099327521620337
+      pixel-art-slash-effect-teal-sheet_40: -51983320827551090
+      pixel-art-slash-effect-teal-sheet_41: -411425662642022898
+      pixel-art-slash-effect-teal-sheet_42: -407863650135802068
+      pixel-art-slash-effect-teal-sheet_43: 4037785546435573013
+      pixel-art-slash-effect-teal-sheet_44: 1669282170686612849
+      pixel-art-slash-effect-teal-sheet_45: -9087450635278433796
+      pixel-art-slash-effect-teal-sheet_46: -671411927660583526
+      pixel-art-slash-effect-teal-sheet_47: 4520068874904162625
+      pixel-art-slash-effect-teal-sheet_48: 2710315670949352843
+      pixel-art-slash-effect-teal-sheet_49: 3112460583489551126
+      pixel-art-slash-effect-teal-sheet_5: -7769678338912367150
+      pixel-art-slash-effect-teal-sheet_50: 2173494428939104381
+      pixel-art-slash-effect-teal-sheet_51: -3182914322458022070
+      pixel-art-slash-effect-teal-sheet_52: -835909645074189529
+      pixel-art-slash-effect-teal-sheet_53: 7075983603784261611
+      pixel-art-slash-effect-teal-sheet_54: 5807834058490809508
+      pixel-art-slash-effect-teal-sheet_55: -3209930918407017621
+      pixel-art-slash-effect-teal-sheet_56: 6708323591444160261
+      pixel-art-slash-effect-teal-sheet_57: -1296489086636275003
+      pixel-art-slash-effect-teal-sheet_58: 4977852879300991299
+      pixel-art-slash-effect-teal-sheet_59: 7877318848246182032
+      pixel-art-slash-effect-teal-sheet_6: -2050894755152769174
+      pixel-art-slash-effect-teal-sheet_60: 4483015223797038355
+      pixel-art-slash-effect-teal-sheet_61: -6821758221910557762
+      pixel-art-slash-effect-teal-sheet_62: 1466599671621090771
+      pixel-art-slash-effect-teal-sheet_63: 1711902588896350739
+      pixel-art-slash-effect-teal-sheet_64: 4702144797130634840
+      pixel-art-slash-effect-teal-sheet_65: 1207132878934126574
+      pixel-art-slash-effect-teal-sheet_66: -2595706361560962626
+      pixel-art-slash-effect-teal-sheet_67: -3784187105137967899
+      pixel-art-slash-effect-teal-sheet_68: 3070778227050121046
+      pixel-art-slash-effect-teal-sheet_69: -4152781292401754997
+      pixel-art-slash-effect-teal-sheet_7: -8539678017440198183
+      pixel-art-slash-effect-teal-sheet_70: 7431366724706632713
+      pixel-art-slash-effect-teal-sheet_71: 5611134476263733679
+      pixel-art-slash-effect-teal-sheet_72: 6913341960892578894
+      pixel-art-slash-effect-teal-sheet_73: 8749366308356679913
+      pixel-art-slash-effect-teal-sheet_74: -2836675446453026183
+      pixel-art-slash-effect-teal-sheet_75: 8162405355329755652
+      pixel-art-slash-effect-teal-sheet_76: 1853443226954673330
+      pixel-art-slash-effect-teal-sheet_77: -6195051485273569204
+      pixel-art-slash-effect-teal-sheet_78: 2299805282453784282
+      pixel-art-slash-effect-teal-sheet_79: -2561104459340429125
+      pixel-art-slash-effect-teal-sheet_8: 6115788082977725120
+      pixel-art-slash-effect-teal-sheet_80: 4074757145146315797
+      pixel-art-slash-effect-teal-sheet_81: -1691179137583485106
+      pixel-art-slash-effect-teal-sheet_82: 1596361751301916946
+      pixel-art-slash-effect-teal-sheet_83: -2954643115532487063
+      pixel-art-slash-effect-teal-sheet_84: -8194340984507759468
+      pixel-art-slash-effect-teal-sheet_85: -467647079591239672
+      pixel-art-slash-effect-teal-sheet_86: 8680935599685915148
+      pixel-art-slash-effect-teal-sheet_87: 8004851826354289515
+      pixel-art-slash-effect-teal-sheet_88: -126009425935503935
+      pixel-art-slash-effect-teal-sheet_9: -236860321879243348
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
