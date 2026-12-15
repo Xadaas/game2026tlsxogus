@@ -8,6 +8,7 @@ public class DialogueBox : MonoBehaviour
     public GameObject panel;
     public TMP_Text nameText;
     public TMP_Text bodyText;
+    [SerializeField] private UnityEngine.UI.Image playerPortrait;
 
     public bool isOpen { get; private set; }
 
@@ -85,6 +86,11 @@ public class DialogueBox : MonoBehaviour
         DialogueLine line = lines[index];
         nameText.text = line?.speaker ?? string.Empty;
         bodyText.text = line?.text ?? string.Empty;
+
+        if (playerPortrait != null)
+        {
+            playerPortrait.enabled = line?.isPlayerLine == true;
+        }
     }
 
     private void Next()

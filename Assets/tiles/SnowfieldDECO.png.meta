@@ -1,0 +1,2665 @@
+fileFormatVersion: 2
+guid: cf0fdf01a995328468ee3a1858084999
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7080311272867076269
+    second: SnowfieldDECO_0
+  - first:
+      213: 8726336704507581565
+    second: SnowfieldDECO_1
+  - first:
+      213: 4922257154933616275
+    second: SnowfieldDECO_2
+  - first:
+      213: -5059073247990948451
+    second: SnowfieldDECO_3
+  - first:
+      213: 578268438684051842
+    second: SnowfieldDECO_4
+  - first:
+      213: 8574949013782346046
+    second: SnowfieldDECO_5
+  - first:
+      213: 362680089738822925
+    second: SnowfieldDECO_6
+  - first:
+      213: -707032549202168370
+    second: SnowfieldDECO_7
+  - first:
+      213: -664346482868512617
+    second: SnowfieldDECO_8
+  - first:
+      213: 9209398682946005469
+    second: SnowfieldDECO_9
+  - first:
+      213: -3372645090828968238
+    second: SnowfieldDECO_10
+  - first:
+      213: -8808842957120301183
+    second: SnowfieldDECO_11
+  - first:
+      213: 2664326702930586959
+    second: SnowfieldDECO_12
+  - first:
+      213: 688862162960756412
+    second: SnowfieldDECO_13
+  - first:
+      213: -5024687699106710020
+    second: SnowfieldDECO_14
+  - first:
+      213: 1589080881061595334
+    second: SnowfieldDECO_15
+  - first:
+      213: 26706984710809974
+    second: SnowfieldDECO_16
+  - first:
+      213: 3512808719716981933
+    second: SnowfieldDECO_17
+  - first:
+      213: 1763358000753508065
+    second: SnowfieldDECO_18
+  - first:
+      213: 2690668196075010186
+    second: SnowfieldDECO_19
+  - first:
+      213: 6826800868241884429
+    second: SnowfieldDECO_20
+  - first:
+      213: 3445313654068589684
+    second: SnowfieldDECO_21
+  - first:
+      213: 7264974582431886126
+    second: SnowfieldDECO_22
+  - first:
+      213: -8414052394788004944
+    second: SnowfieldDECO_23
+  - first:
+      213: -8926653809556961707
+    second: SnowfieldDECO_24
+  - first:
+      213: 6453914765515644213
+    second: SnowfieldDECO_25
+  - first:
+      213: 8576687679389416003
+    second: SnowfieldDECO_26
+  - first:
+      213: 8467882998378976506
+    second: SnowfieldDECO_27
+  - first:
+      213: -3814515732409501967
+    second: SnowfieldDECO_28
+  - first:
+      213: -774235470342418268
+    second: SnowfieldDECO_29
+  - first:
+      213: 2261865227878058887
+    second: SnowfieldDECO_30
+  - first:
+      213: -4186905731305104819
+    second: SnowfieldDECO_31
+  - first:
+      213: 4367788466192731034
+    second: SnowfieldDECO_32
+  - first:
+      213: 3026356362254039019
+    second: SnowfieldDECO_33
+  - first:
+      213: -346600356662296374
+    second: SnowfieldDECO_34
+  - first:
+      213: 2139027201297553219
+    second: SnowfieldDECO_35
+  - first:
+      213: -1965864184058962512
+    second: SnowfieldDECO_36
+  - first:
+      213: -958353179300424689
+    second: SnowfieldDECO_37
+  - first:
+      213: -4732998791280266169
+    second: SnowfieldDECO_38
+  - first:
+      213: -7525280355774244451
+    second: SnowfieldDECO_39
+  - first:
+      213: -3573594553987701177
+    second: SnowfieldDECO_40
+  - first:
+      213: -3908803466379801544
+    second: SnowfieldDECO_41
+  - first:
+      213: 4686140141328453018
+    second: SnowfieldDECO_42
+  - first:
+      213: -8839160823147555545
+    second: SnowfieldDECO_43
+  - first:
+      213: 6807407319904655612
+    second: SnowfieldDECO_44
+  - first:
+      213: 866537423103410882
+    second: SnowfieldDECO_45
+  - first:
+      213: 7863201774127856351
+    second: SnowfieldDECO_46
+  - first:
+      213: 828858267484198767
+    second: SnowfieldDECO_47
+  - first:
+      213: 3268413994970847620
+    second: SnowfieldDECO_48
+  - first:
+      213: -4806574045166411921
+    second: SnowfieldDECO_49
+  - first:
+      213: 8779879941422183824
+    second: SnowfieldDECO_50
+  - first:
+      213: -4910521435381946180
+    second: SnowfieldDECO_51
+  - first:
+      213: 3964211949774475654
+    second: SnowfieldDECO_52
+  - first:
+      213: 4966470521941047676
+    second: SnowfieldDECO_53
+  - first:
+      213: -3664728294575351944
+    second: SnowfieldDECO_54
+  - first:
+      213: -6125011224021259894
+    second: SnowfieldDECO_55
+  - first:
+      213: 5821875578816924885
+    second: SnowfieldDECO_56
+  - first:
+      213: 5091173663098293150
+    second: SnowfieldDECO_57
+  - first:
+      213: 1219964985682634719
+    second: SnowfieldDECO_58
+  - first:
+      213: 7850602829578443435
+    second: SnowfieldDECO_59
+  - first:
+      213: -5264770452087199828
+    second: SnowfieldDECO_60
+  - first:
+      213: 1236665511425457680
+    second: SnowfieldDECO_61
+  - first:
+      213: -7935184097466063485
+    second: SnowfieldDECO_62
+  - first:
+      213: 807523385674901345
+    second: SnowfieldDECO_63
+  - first:
+      213: 2766538212710492483
+    second: SnowfieldDECO_64
+  - first:
+      213: 7045999417363908650
+    second: SnowfieldDECO_65
+  - first:
+      213: -5116934243171003476
+    second: SnowfieldDECO_66
+  - first:
+      213: -5150699561262188211
+    second: SnowfieldDECO_67
+  - first:
+      213: 2183869059068134124
+    second: SnowfieldDECO_68
+  - first:
+      213: 9189175596305413401
+    second: SnowfieldDECO_69
+  - first:
+      213: 2846378979661993174
+    second: SnowfieldDECO_70
+  - first:
+      213: -1524751471565266072
+    second: SnowfieldDECO_71
+  - first:
+      213: 1914494743818675857
+    second: SnowfieldDECO_72
+  - first:
+      213: 630329097958187741
+    second: SnowfieldDECO_73
+  - first:
+      213: 4022388897518476560
+    second: SnowfieldDECO_74
+  - first:
+      213: -2278633362439349920
+    second: SnowfieldDECO_75
+  - first:
+      213: 2793925876755041569
+    second: SnowfieldDECO_76
+  - first:
+      213: -3232729809052200870
+    second: SnowfieldDECO_77
+  - first:
+      213: -8735328083588542770
+    second: SnowfieldDECO_78
+  - first:
+      213: -3071244817383047887
+    second: SnowfieldDECO_79
+  - first:
+      213: -8011555380539726080
+    second: SnowfieldDECO_80
+  - first:
+      213: -7207021291568851261
+    second: SnowfieldDECO_81
+  - first:
+      213: 4801639974426975594
+    second: SnowfieldDECO_82
+  - first:
+      213: 4810730304434085233
+    second: SnowfieldDECO_83
+  - first:
+      213: -965320881993248803
+    second: SnowfieldDECO_84
+  - first:
+      213: -8016373183182337292
+    second: SnowfieldDECO_85
+  - first:
+      213: -8249526232475972752
+    second: SnowfieldDECO_86
+  - first:
+      213: -7363104964399673703
+    second: SnowfieldDECO_87
+  - first:
+      213: 4248055548052761025
+    second: SnowfieldDECO_88
+  - first:
+      213: -4213034355322604663
+    second: SnowfieldDECO_89
+  - first:
+      213: 7829543457754152184
+    second: SnowfieldDECO_90
+  - first:
+      213: -6905699640095315702
+    second: SnowfieldDECO_91
+  - first:
+      213: -810756106494690213
+    second: SnowfieldDECO_92
+  - first:
+      213: -4887240351836410691
+    second: SnowfieldDECO_93
+  - first:
+      213: 2629792717545302258
+    second: SnowfieldDECO_94
+  - first:
+      213: 5417757749821756469
+    second: SnowfieldDECO_95
+  - first:
+      213: -7886924853541152701
+    second: SnowfieldDECO_96
+  - first:
+      213: -3099381995230777579
+    second: SnowfieldDECO_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SnowfieldDECO_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 866
+        width: 331
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3576091196eadbd90800000000000000
+      internalID: -7080311272867076269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_1
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 878
+        width: 242
+        height: 358
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7490a6affc2a1970800000000000000
+      internalID: 8726336704507581565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_2
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1219
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e61fc9dce5f4440800000000000000
+      internalID: 4922257154933616275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_3
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1175
+        width: 80
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d51d06faf8ac9b0800000000000000
+      internalID: -5059073247990948451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_4
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 931
+        width: 321
+        height: 301
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2892598c41c660800800000000000000
+      internalID: 578268438684051842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_5
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1207
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39359d22b6500770800000000000000
+      internalID: 8574949013782346046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_6
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 899
+        width: 209
+        height: 297
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d054dfbbe9f780500800000000000000
+      internalID: 362680089738822925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_7
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1197
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec57a2c74ad1036f0800000000000000
+      internalID: -707032549202168370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_8
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1199
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79897d8c464c7c6f0800000000000000
+      internalID: -664346482868512617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_9
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1134
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd962f30f4b5ecf70800000000000000
+      internalID: 9209398682946005469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_10
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de9cafa825f131d0800000000000000
+      internalID: -3372645090828968238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_11
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 887
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18794a27004b0c580800000000000000
+      internalID: -8808842957120301183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_12
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 859
+        width: 56
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4de3c5250799f420800000000000000
+      internalID: 2664326702930586959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_13
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 813
+        width: 59
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbeab7acc745f8900800000000000000
+      internalID: 688862162960756412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_14
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 839
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd387bd829b44ab0800000000000000
+      internalID: -5024687699106710020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_15
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 851
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c88a0b54ac8d0610800000000000000
+      internalID: 1589080881061595334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_16
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 875
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679a5b07cd1ee5000800000000000000
+      internalID: 26706984710809974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_17
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 869
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac10ae3be000c030800000000000000
+      internalID: 3512808719716981933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_18
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 801
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee71ce42c4b87810800000000000000
+      internalID: 1763358000753508065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_19
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 681
+        width: 133
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88fd73f77c275520800000000000000
+      internalID: 2690668196075010186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_20
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 810
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05c2ef383badbe50800000000000000
+      internalID: 6826800868241884429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_21
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 689
+        width: 120
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474bf8aa38630df20800000000000000
+      internalID: 3445313654068589684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_22
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 761
+        width: 55
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b281824ef52d460800000000000000
+      internalID: 7264974582431886126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_23
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 705
+        width: 117
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbd22f2de74b3b80800000000000000
+      internalID: -8414052394788004944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_24
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 658
+        width: 90
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5564878d7a72e1480800000000000000
+      internalID: -8926653809556961707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_25
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 701
+        width: 77
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d5531f849e09950800000000000000
+      internalID: 6453914765515644213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_26
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 125
+        width: 404
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ab97fc004860770800000000000000
+      internalID: 8576687679389416003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_27
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 652
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4d2f5e8b6f38570800000000000000
+      internalID: 8467882998378976506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_28
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 694
+        width: 104
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6b79bc62e101bc0800000000000000
+      internalID: -3814515732409501967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_29
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 676
+        width: 128
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a09bb911fc5145f0800000000000000
+      internalID: -774235470342418268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_30
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 660
+        width: 25
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bca7dd072c36f10800000000000000
+      internalID: 2261865227878058887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_31
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 594
+        width: 186
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a1389ab6f15e5c0800000000000000
+      internalID: -4186905731305104819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_32
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 550
+        width: 80
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b477de7708d9c30800000000000000
+      internalID: 4367788466192731034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_33
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 562
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be735efb317cff920800000000000000
+      internalID: 3026356362254039019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_34
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 584
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0ce1edfc0a03bf0800000000000000
+      internalID: -346600356662296374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_35
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 544
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3471d3218e95fad10800000000000000
+      internalID: 2139027201297553219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_36
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 540
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd9080b0f8d7b4e0800000000000000
+      internalID: -1965864184058962512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_37
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 558
+        width: 77
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f049e6a6cde33b2f0800000000000000
+      internalID: -958353179300424689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_38
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 528
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744f2630da2015eb0800000000000000
+      internalID: -4732998791280266169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_39
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 529
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99d9d61365d09790800000000000000
+      internalID: -7525280355774244451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_40
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 549
+        width: 46
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746ea46dfaa086ec0800000000000000
+      internalID: -3573594553987701177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_41
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 527
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ccd9105f321c9c0800000000000000
+      internalID: -3908803466379801544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_42
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 544
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9dc49b51a3880140800000000000000
+      internalID: 4686140141328453018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 473
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7259dbf201ef45580800000000000000
+      internalID: -8839160823147555545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_44
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 529
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf89f48e3e4c87e50800000000000000
+      internalID: 6807407319904655612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_45
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 519
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c249a8f13f860c00800000000000000
+      internalID: 866537423103410882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_46
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 517
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdabc104a54bf1d60800000000000000
+      internalID: 7863201774127856351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_47
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 489
+        width: 33
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f679a8ae332b08b00800000000000000
+      internalID: 828858267484198767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_48
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 519
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489172d263dbb5d20800000000000000
+      internalID: 3268413994970847620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_49
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 143
+        width: 294
+        height: 387
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f5e3b4f5e9b4db0800000000000000
+      internalID: -4806574045166411921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_50
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 527
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095fb07f94668d970800000000000000
+      internalID: 8779879941422183824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_51
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 513
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb82e1685c25adbb0800000000000000
+      internalID: -4910521435381946180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_52
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 355
+        width: 158
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6819aa8d3c5b30730800000000000000
+      internalID: 3964211949774475654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_53
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 517
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79bebf40a27ce440800000000000000
+      internalID: 4966470521941047676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_54
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 503
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877538b5805442dc0800000000000000
+      internalID: -3664728294575351944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_55
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 503
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89aee25eb69ffaa0800000000000000
+      internalID: -6125011224021259894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_56
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 495
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc87e94ef47bc050800000000000000
+      internalID: 5821875578816924885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_57
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 463
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b4ccee87b77a640800000000000000
+      internalID: 5091173663098293150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_58
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 480
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7270ad0bf2ee010800000000000000
+      internalID: 1219964985682634719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_59
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 465
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa13b1eda1f2fc60800000000000000
+      internalID: 7850602829578443435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_60
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 435
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7ae53fa27cfe6b0800000000000000
+      internalID: -5264770452087199828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_61
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 419
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ebd720bb4892110800000000000000
+      internalID: 1236665511425457680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_62
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 425
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385e4331b1090e190800000000000000
+      internalID: -7935184097466063485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_63
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 444
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16729f6ad36e43b00800000000000000
+      internalID: 807523385674901345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_64
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 435
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3492722c8d7b46620800000000000000
+      internalID: 2766538212710492483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_65
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 415
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28c597832b68c160800000000000000
+      internalID: 7045999417363908650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_66
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 412
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca392c0aa6ffcf8b0800000000000000
+      internalID: -5116934243171003476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_67
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 413
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49f432e90a0588b0800000000000000
+      internalID: -5150699561262188211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_68
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 388
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce209bda659ae4e10800000000000000
+      internalID: 2183869059068134124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_69
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 421
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915f87cb482868f70800000000000000
+      internalID: 9189175596305413401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_70
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 407
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d454eae99e508720800000000000000
+      internalID: 2846378979661993174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_71
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 405
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86329967d9ef6dae0800000000000000
+      internalID: -1524751471565266072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_72
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 400
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1962aa973d6a19a10800000000000000
+      internalID: 1914494743818675857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_73
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 407
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2e36799f06fb800800000000000000
+      internalID: 630329097958187741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_74
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 398
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d5019046562d730800000000000000
+      internalID: 4022388897518476560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_75
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 395
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069d272970ba060e0800000000000000
+      internalID: -2278633362439349920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 244
+        width: 67
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d81c438c406c620800000000000000
+      internalID: 2793925876755041569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_77
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 240
+        width: 60
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5090accd590323d0800000000000000
+      internalID: -3232729809052200870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_78
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 233
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece0635c361e5c680800000000000000
+      internalID: -8735328083588542770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_79
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 242
+        width: 64
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dbf995c1fb065d0800000000000000
+      internalID: -3071244817383047887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_80
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 134
+        width: 138
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0076f8414dc31d090800000000000000
+      internalID: -8011555380539726080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 173
+        width: 67
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c69c5bd1548bfb90800000000000000
+      internalID: -7207021291568851261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_82
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 166
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d1907dd1ad2a240800000000000000
+      internalID: 4801639974426975594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_83
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 166
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d100a39b523c240800000000000000
+      internalID: 4810730304434085233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_84
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 163
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf8686b5cd7a92f0800000000000000
+      internalID: -965320881993248803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_85
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 184
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa037dff0f10c090800000000000000
+      internalID: -8016373183182337292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_86
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 162
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bc004799bc38d80800000000000000
+      internalID: -8249526232475972752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_87
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 92
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eca09db0ff0d990800000000000000
+      internalID: -7363104964399673703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_88
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 93
+        width: 69
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9efc7830024fa30800000000000000
+      internalID: 4248055548052761025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_89
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 93
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983ba70539b4885c0800000000000000
+      internalID: -4213034355322604663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_90
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 93
+        width: 64
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc7be8ca4028ac60800000000000000
+      internalID: 7829543457754152184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_91
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 109
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09639ae3c60a20a0800000000000000
+      internalID: -6905699640095315702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_92
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 101
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cb7e0ed9d9fb4f0800000000000000
+      internalID: -810756106494690213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_93
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 87
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbce5d03bc80d2cb0800000000000000
+      internalID: -4887240351836410691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_94
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 13
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8623a1b86ee7420800000000000000
+      internalID: 2629792717545302258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_95
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 14
+        width: 58
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534de3d08fdbf2b40800000000000000
+      internalID: 5417757749821756469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_96
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 12
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348da76e1a30c8290800000000000000
+      internalID: -7886924853541152701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowfieldDECO_97
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 13
+        width: 70
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f270f1f78ccf4d0800000000000000
+      internalID: -3099381995230777579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 01310107c078f0342a6d140601e45472
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SnowfieldDECO_0: -7080311272867076269
+      SnowfieldDECO_1: 8726336704507581565
+      SnowfieldDECO_10: -3372645090828968238
+      SnowfieldDECO_11: -8808842957120301183
+      SnowfieldDECO_12: 2664326702930586959
+      SnowfieldDECO_13: 688862162960756412
+      SnowfieldDECO_14: -5024687699106710020
+      SnowfieldDECO_15: 1589080881061595334
+      SnowfieldDECO_16: 26706984710809974
+      SnowfieldDECO_17: 3512808719716981933
+      SnowfieldDECO_18: 1763358000753508065
+      SnowfieldDECO_19: 2690668196075010186
+      SnowfieldDECO_2: 4922257154933616275
+      SnowfieldDECO_20: 6826800868241884429
+      SnowfieldDECO_21: 3445313654068589684
+      SnowfieldDECO_22: 7264974582431886126
+      SnowfieldDECO_23: -8414052394788004944
+      SnowfieldDECO_24: -8926653809556961707
+      SnowfieldDECO_25: 6453914765515644213
+      SnowfieldDECO_26: 8576687679389416003
+      SnowfieldDECO_27: 8467882998378976506
+      SnowfieldDECO_28: -3814515732409501967
+      SnowfieldDECO_29: -774235470342418268
+      SnowfieldDECO_3: -5059073247990948451
+      SnowfieldDECO_30: 2261865227878058887
+      SnowfieldDECO_31: -4186905731305104819
+      SnowfieldDECO_32: 4367788466192731034
+      SnowfieldDECO_33: 3026356362254039019
+      SnowfieldDECO_34: -346600356662296374
+      SnowfieldDECO_35: 2139027201297553219
+      SnowfieldDECO_36: -1965864184058962512
+      SnowfieldDECO_37: -958353179300424689
+      SnowfieldDECO_38: -4732998791280266169
+      SnowfieldDECO_39: -7525280355774244451
+      SnowfieldDECO_4: 578268438684051842
+      SnowfieldDECO_40: -3573594553987701177
+      SnowfieldDECO_41: -3908803466379801544
+      SnowfieldDECO_42: 4686140141328453018
+      SnowfieldDECO_43: -8839160823147555545
+      SnowfieldDECO_44: 6807407319904655612
+      SnowfieldDECO_45: 866537423103410882
+      SnowfieldDECO_46: 7863201774127856351
+      SnowfieldDECO_47: 828858267484198767
+      SnowfieldDECO_48: 3268413994970847620
+      SnowfieldDECO_49: -4806574045166411921
+      SnowfieldDECO_5: 8574949013782346046
+      SnowfieldDECO_50: 8779879941422183824
+      SnowfieldDECO_51: -4910521435381946180
+      SnowfieldDECO_52: 3964211949774475654
+      SnowfieldDECO_53: 4966470521941047676
+      SnowfieldDECO_54: -3664728294575351944
+      SnowfieldDECO_55: -6125011224021259894
+      SnowfieldDECO_56: 5821875578816924885
+      SnowfieldDECO_57: 5091173663098293150
+      SnowfieldDECO_58: 1219964985682634719
+      SnowfieldDECO_59: 7850602829578443435
+      SnowfieldDECO_6: 362680089738822925
+      SnowfieldDECO_60: -5264770452087199828
+      SnowfieldDECO_61: 1236665511425457680
+      SnowfieldDECO_62: -7935184097466063485
+      SnowfieldDECO_63: 807523385674901345
+      SnowfieldDECO_64: 2766538212710492483
+      SnowfieldDECO_65: 7045999417363908650
+      SnowfieldDECO_66: -5116934243171003476
+      SnowfieldDECO_67: -5150699561262188211
+      SnowfieldDECO_68: 2183869059068134124
+      SnowfieldDECO_69: 9189175596305413401
+      SnowfieldDECO_7: -707032549202168370
+      SnowfieldDECO_70: 2846378979661993174
+      SnowfieldDECO_71: -1524751471565266072
+      SnowfieldDECO_72: 1914494743818675857
+      SnowfieldDECO_73: 630329097958187741
+      SnowfieldDECO_74: 4022388897518476560
+      SnowfieldDECO_75: -2278633362439349920
+      SnowfieldDECO_76: 2793925876755041569
+      SnowfieldDECO_77: -3232729809052200870
+      SnowfieldDECO_78: -8735328083588542770
+      SnowfieldDECO_79: -3071244817383047887
+      SnowfieldDECO_8: -664346482868512617
+      SnowfieldDECO_80: -8011555380539726080
+      SnowfieldDECO_81: -7207021291568851261
+      SnowfieldDECO_82: 4801639974426975594
+      SnowfieldDECO_83: 4810730304434085233
+      SnowfieldDECO_84: -965320881993248803
+      SnowfieldDECO_85: -8016373183182337292
+      SnowfieldDECO_86: -8249526232475972752
+      SnowfieldDECO_87: -7363104964399673703
+      SnowfieldDECO_88: 4248055548052761025
+      SnowfieldDECO_89: -4213034355322604663
+      SnowfieldDECO_9: 9209398682946005469
+      SnowfieldDECO_90: 7829543457754152184
+      SnowfieldDECO_91: -6905699640095315702
+      SnowfieldDECO_92: -810756106494690213
+      SnowfieldDECO_93: -4887240351836410691
+      SnowfieldDECO_94: 2629792717545302258
+      SnowfieldDECO_95: 5417757749821756469
+      SnowfieldDECO_96: -7886924853541152701
+      SnowfieldDECO_97: -3099381995230777579
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

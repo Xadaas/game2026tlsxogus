@@ -9,6 +9,13 @@ public sealed class PlayerMeleeAttack : MonoBehaviour
     [SerializeField] private LayerMask targetLayers = Physics2D.AllLayers;
     [SerializeField] private Grid grid;
 
+    [Header("Attack Effect")]
+    [SerializeField] private GameObject slashEffectPrefab;
+    [SerializeField, Min(0.01f)] private float slashEffectScale = 0.6f;
+    [SerializeField, Min(0.01f), Tooltip("Minimum time before removing the slash effect, in seconds.")]
+    private float slashEffectDuration = 0.25f;
+    [SerializeField] private float slashEffectRotationOffset;
+
     private readonly HashSet<Health> hitTargets = new();
     private TopDownPlayer player;
     private PlayerStats stats;
@@ -47,6 +54,7 @@ public sealed class PlayerMeleeAttack : MonoBehaviour
 
         nextAttackTime = now + 1d / stats.AttacksPerSecond;
         GetAttackBox(out Vector2 center, out Vector2 size);
+        PlaySlashEffect(center);
 
         hitTargets.Clear();
         foreach (Collider2D collider in Physics2D.OverlapBoxAll(center, size, 0f, targetLayers))
@@ -59,6 +67,36 @@ public sealed class PlayerMeleeAttack : MonoBehaviour
         }
 
         return true;
+    }
+
+    private void PlaySlashEffect(Vector2 center)
+    {
+        if (slashEffectPrefab == null)
+        {
+            return;
+        }
+
+        Vector2 facing = player.FacingDirection;
+        float angle = Mathf.Atan2(facing.y, facing.x) * Mathf.Rad2Deg + slashEffectRotationOffset;
+        Vector3 position = new(center.x, center.y, transform.position.z);
+        GameObject effect = Instantiate(slashEffectPrefab, position, Quaternion.Euler(0f, 0f, angle));
+        effect.transform.localScale *= slashEffectScale;
+
+        float lifetime = slashEffectDuration;
+        Animator animator = effect.GetComponentInChildren<Animator>();
+        if (animator != null && animator.isActiveAndEnabled &&
+            animator.runtimeAnimatorController != null && animator.speed > 0f)
+        {
+            foreach (AnimationClip clip in animator.runtimeAnimatorController.animationClips)
+            {
+                if (clip != null)
+                {
+                    lifetime = Mathf.Max(lifetime, clip.length / animator.speed + Time.deltaTime);
+                }
+            }
+        }
+
+        Destroy(effect, lifetime);
     }
 
     private void GetAttackBox(out Vector2 center, out Vector2 size)
